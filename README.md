@@ -186,14 +186,10 @@
 <br />
 
 ## ✨ GitHub Highlights 
-
 <div style="display: flex; justify-content: center; align-items: center; flex-wrap: nowrap; gap: 30px;">
-  <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=ShuaibuPassionateProgrammer&show_icons=true&theme=radical&count_private=true" alt="GitHub Stats" width="350" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShuaibuPassionateProgrammer&layout=compact&theme=radical" alt="Top Languages" width="300" />
-<!--     <img src="https://streak-stats.demolab.com?user=ShuaibuPassionateProgrammer&theme=radical&hide_border=false" alt="GitHub Streak" width="350" /> -->
-  </p>
-</div> 
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=ShuaibuPassionateProgrammer&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ShuaibuPassionateProgrammer&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="49%" />
+</div>
 
 ## 🏅 Achievements & Certifications
 
@@ -206,6 +202,16 @@ Mastered modern CSS techniques, Flexbox, CSS Grid, and responsive design princip
 **🧮 [JavaScript Algorithms & Data Structures Certification](https://www.freecodecamp.org/certification/ShuaibuPassionateProgrammer/javascript-algorithms-and-data-structures-v8)**  
 *freeCodeCamp (300+ hours)*  
 Developed strong foundation in ES6+ JavaScript, functional programming, and algorithmic thinking. Completed comprehensive challenges covering data manipulation, algorithm optimization, and problem-solving techniques essential for building robust applications.
+
+**📜 [Introduction to Web Development](https://distinction.app/public-certificate/7fb8e799-aead-48c0-9c8c-b7160e627c8a)** <br />
+💻 Introduction to Web Development
+Distinction
+Built a strong foundation in web development concepts, including HTML, CSS, and basic JavaScript. Learned how websites are structured, styled, and made interactive while developing an understanding of best practices for creating clean, user-friendly, and responsive web pages.
+
+**📜 [Mastering Productivity, Collaboration & Problem Solving for High-Performers](https://distinction.app/public-certificate/f717fdd2-7082-486d-8dab-2fab1fd853ce)** <br />
+🎯 Mastering Productivity, Collaboration & Problem Solving for High-Performers
+Distinction
+Strengthened essential professional skills including time management, goal setting, effective collaboration, and structured problem-solving. Gained practical strategies for improving focus, teamwork, and decision-making in high-performance and real-world work environments.
 
 ### 💬 What I Love Discussing
 
