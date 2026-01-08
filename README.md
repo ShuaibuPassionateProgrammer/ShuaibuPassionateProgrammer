@@ -195,23 +195,31 @@
 
 ### 📜 Verified Credentials
 
-**🎨 [Responsive Web Design Certification](https://www.freecodecamp.org/certification/ShuaibuPassionateProgrammer/responsive-web-design)**  
+**🎨 [Responsive Web Design Certification](https://www.freecodecamp.org/certification/ShuaibuPassionateProgrammer/responsive-web-design)** 
+
 *freeCodeCamp (300+ hours)*  
 Mastered modern CSS techniques, Flexbox, CSS Grid, and responsive design principles. Built 5 real-world projects including a personal portfolio, survey form, and product landing page — demonstrating proficiency in creating accessible, mobile-first web experiences.
 
-**🧮 [JavaScript Algorithms & Data Structures Certification](https://www.freecodecamp.org/certification/ShuaibuPassionateProgrammer/javascript-algorithms-and-data-structures-v8)**  
+**🧮 [JavaScript Algorithms & Data Structures Certification](https://www.freecodecamp.org/certification/ShuaibuPassionateProgrammer/javascript-algorithms-and-data-structures-v8)** 
+
 *freeCodeCamp (300+ hours)*  
 Developed strong foundation in ES6+ JavaScript, functional programming, and algorithmic thinking. Completed comprehensive challenges covering data manipulation, algorithm optimization, and problem-solving techniques essential for building robust applications.
 
-**📜 [Introduction to Web Development](https://distinction.app/public-certificate/7fb8e799-aead-48c0-9c8c-b7160e627c8a)** <br />
+**📜 [Introduction to Web Development](https://distinction.app/public-certificate/7fb8e799-aead-48c0-9c8c-b7160e627c8a)**
+
 💻 Introduction to Web Development
 Distinction
 Built a strong foundation in web development concepts, including HTML, CSS, and basic JavaScript. Learned how websites are structured, styled, and made interactive while developing an understanding of best practices for creating clean, user-friendly, and responsive web pages.
 
-**📜 [Mastering Productivity, Collaboration & Problem Solving for High-Performers](https://distinction.app/public-certificate/f717fdd2-7082-486d-8dab-2fab1fd853ce)** <br />
+**📜 [Mastering Productivity, Collaboration & Problem Solving for High-Performers](https://distinction.app/public-certificate/f717fdd2-7082-486d-8dab-2fab1fd853ce)** 
+
 🎯 Mastering Productivity, Collaboration & Problem Solving for High-Performers
 Distinction
 Strengthened essential professional skills including time management, goal setting, effective collaboration, and structured problem-solving. Gained practical strategies for improving focus, teamwork, and decision-making in high-performance and real-world work environments.
+
+**🎓 [Flexisaf Internship Program (FIP) - Frontend Development Pathway](https://drive.google.com/file/d/1exeLjKKm1nxHxpEzKpKTdl6NGGtvXJ3_/view)**
+
+I am proud to have participated in the Flexisaf Internship Program (FIP) during the September to December 2025 cohort. This certificate reflects my achievements in the Frontend Development pathway, where I gained valuable skills and experience in web development.
 
 ### 💬 What I Love Discussing
 
